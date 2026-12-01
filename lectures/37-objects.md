@@ -120,4 +120,4 @@ print(l.feet)
 
 ## Object-oriented programming
 
-- Classes an objects create abstractions for bundling data and behavior
+- Classes and objects create abstractions for bundling data and behavior
