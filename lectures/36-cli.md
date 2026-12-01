@@ -122,3 +122,8 @@ echo "Hello, world"
 
 print("Hello, world")
 ```
+
+## Advent of Code
+
+- [Login](https://adventofcode.com/2026/auth/login)
+- Enter the code 1507160-fceefd29 on the [private leaderboard page](https://adventofcode.com/2026/leaderboard/private/view/1507160)
